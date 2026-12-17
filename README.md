@@ -6,7 +6,7 @@
 
 CollegeGPT is a comprehensive **full-stack web application** designed to digitally manage and simplify various college operations. The platform provides separate services for **students, administrators, and visitors**, bringing important college services into one centralized system.
 
-From **admission applications and academic management** to **hostel services, grievances, event booking, online payments, notifications, and AI-powered college queries**, CollegeGPT aims to create a smarter and more connected digital college ecosystem.
+From **admission applications and academic management** to **hostel services, grievances, event booking, online payments, notifications, and AI-powered college queries**, CollegeGPT aims to create a smarter and more connected digital college ecosystem. 
 
 ---
 
